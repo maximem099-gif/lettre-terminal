@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070308">
+  <meta name="color-scheme" content="dark">
+  <title>amour@terminal — une lettre pour toi</title>
+  <meta name="description" content="Une enveloppe en ASCII t’attend dans un terminal. Ouvre-la pour découvrir ce qu’elle cache.">
+
+  <!-- Open Graph pour l’aperçu Discord / réseaux sociaux.
+       URLs absolues basées sur le compte GitHub maximem099-gif. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="amour@terminal">
+  <meta property="og:title" content="amour@terminal — une lettre pour toi">
+  <meta property="og:description" content="Une enveloppe en ASCII t’attend dans un terminal. Ouvre-la pour découvrir ce qu’elle cache.">
+  <meta property="og:image" content="https://maximem099-gif.github.io/lettre-terminal/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Une enveloppe rose dessinée en caractères ASCII, encore fermée, dans une fenêtre de terminal noire.">
+  <meta property="og:url" content="https://maximem099-gif.github.io/lettre-terminal/">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="amour@terminal — une lettre pour toi">
+  <meta name="twitter:description" content="Une enveloppe en ASCII t’attend dans un terminal. Ouvre-la pour découvrir ce qu’elle cache.">
+  <meta name="twitter:image" content="https://maximem099-gif.github.io/lettre-terminal/preview.png">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070308'/%3E%3Crect x='5' y='8' width='22' height='16' rx='1.5' fill='none' stroke='%23ff9ec4' stroke-width='1.6'/%3E%3Cpath d='M5.5 9.5 16 17l10.5-7.5' fill='none' stroke='%23ff9ec4' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="ambient" aria-hidden="true"></canvas>
+
+  <main class="terminal" aria-label="Terminal amour">
+    <header class="terminal__bar">
+      <span class="terminal__dots" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+      <h1 class="terminal__title">amour@terminal</h1>
+      <span class="terminal__meta" aria-hidden="true">80×24</span>
+    </header>
+
+    <div class="terminal__screen">
+      <canvas
+        id="scene"
+        tabindex="0"
+        role="button"
+        aria-expanded="false"
+        aria-label="Ouvrir l’enveloppe"
+        aria-describedby="instructions status"
+      ></canvas>
+
+      <p class="hint" id="hint" data-visible="true" aria-hidden="true">
+        <span class="hint__prompt" aria-hidden="true">&gt;</span><span class="hint__text">clique pour ouvrir</span><span class="hint__cursor" aria-hidden="true">_</span>
+      </p>
+
+      <p class="sr-only" id="instructions">Appuie sur Entrée ou Espace pour ouvrir ou refermer l’enveloppe.</p>
+      <p class="sr-only" id="status" aria-live="polite"></p>
+
+      <noscript>
+        <p class="noscript">Active JavaScript pour ouvrir la lettre.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
