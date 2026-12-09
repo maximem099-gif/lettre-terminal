@@ -92,7 +92,7 @@ L’image `preview.png` montre volontairement l’enveloppe encore fermée, pour
 
 - Le canvas n’utilise **que les caractères `0` et `1`** : enveloppe, cœur, halo, particules, ondes et fond. Seuls le titre de la fenêtre et l’indication « clique pour ouvrir » restent du texte HTML.
 - Deux palettes de **16 niveaux de luminosité** sont préparées à l’avance : rose clair de l’enveloppe (`#ff9ec4`) et rose plus foncé du cœur (`#e0457b`). Les chiffres sont pré-rendus en images (sprites) pour chaque niveau, puis composés sur le canvas.
-- La grille mesure environ 9 px par cellule sur ordinateur et 7 px sur mobile, avec un rendu adapté au `devicePixelRatio` (plafonné à 2) pour rester net.
+- La grille mesure environ 8 px par cellule sur ordinateur et 7 px sur mobile, avec un rendu adapté au `devicePixelRatio` (plafonné à 2) pour rester net.
 - Les couches statiques (enveloppe fermée/ouverte, cœur, halo) sont mises en cache sur des canvas hors écran. Les états au repos restent ainsi très légers, avec des temps de rendu inférieurs à la cible de 16,7 ms.
 - Les chiffres du fond se renouvellent par vagues lumineuses lentes. À l’ouverture, des particules de `0` et de `1` s’échappent du rabat ; chaque battement du cœur émet une onde douce.
 - `prefers-reduced-motion` est respecté : plus de flottement, de battement, de particules, d’ondes ni de vagues de chiffres. L’ouverture, la fermeture et l’accès clavier restent fonctionnels.

@@ -185,7 +185,7 @@
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     fitCanvas(sceneCanvas, ctx, width, height, dpr);
 
-    const desiredCell = width < 560 ? 7 : 9;
+    const desiredCell = width < 560 ? 7 : 8;
     const cellDevice = Math.max(5, Math.round(desiredCell * dpr));
     const cell = cellDevice / dpr;
     const cols = Math.ceil(width / cell);
